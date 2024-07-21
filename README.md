@@ -2,23 +2,8 @@
 
 # 
 
-![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework11/blob/main/Screenshots/Screenshot%20from%202024-07-18%2019-07-45.png)
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework11/blob/main/Screenshot%20from%202024-07-20%2023-50-07.png)
 
-![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework11/blob/main/Screenshots/Screenshot%20from%202024-07-18%2019-08-23.png)
-
-![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework11/blob/main/Screenshots/Screenshot%20from%202024-07-18%2019-08-33.png)
-
-![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework11/blob/main/Screenshots/Screenshot%20from%202024-07-18%2019-08-42.png)
-
-![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework11/blob/main/Screenshots/Screenshot%20from%202024-07-18%2019-06-29.png)
-
-![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework11/blob/main/Screenshots/Screenshot%20from%202024-07-18%2019-06-46.png)
-
-![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework11/blob/main/Screenshots/Screenshot%20from%202024-07-18%2019-07-01.png)
-
-![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework11/blob/main/Screenshots/Screenshot%20from%202024-07-18%2019-07-15.png)
-
-![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework11/blob/main/Screenshots/Screenshot%20from%202024-07-18%2019-07-31.png)
 
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
